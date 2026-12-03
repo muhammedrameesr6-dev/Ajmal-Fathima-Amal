@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
+  <!-- Primary Meta Tags -->
+  <title>Wedding Reception Invitation — Ajmal & Fathima Amal</title>
+  <meta name="title" content="Wedding Reception Invitation — Ajmal & Fathima Amal">
+  <meta name="description" content="Cordially invite your presence for the Wedding Reception of Ajmal. N.V with Fathima Amal. C.P.">
+  <meta name="theme-color" content="#F4F7FB">
+
+  <!-- Open Graph / WhatsApp / Instagram / Facebook Social Share Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="Wedding Reception Invitation — Ajmal & Fathima Amal">
+  <meta property="og:description" content="Cordially invite your presence for the Wedding Reception of Ajmal. N.V with Fathima Amal. C.P.">
+  <meta property="og:image" content="assets/coveraaa.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="">
+  <meta property="twitter:title" content="Wedding Reception Invitation — Ajmal & Fathima Amal">
+  <meta property="twitter:description" content="Cordially invite your presence for the Wedding Reception of Ajmal. N.V with Fathima Amal. C.P.">
+  <meta property="twitter:image" content="assets/coveraaa.png">
+
+  <!-- Premium High-End Calligraphy & Serif Fonts from Google Fonts -->
+<!-- Premium High-End Calligraphy & Serif Fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Arizonia&family=Birthstone+Bounce:wght@400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600&family=Great+Vibes&family=Italianno&family=Marck+Script&family=MonteCarlo&family=Montserrat:wght@300;400;500&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Rouge+Script&family=Sacramento&family=Whisper&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+
+  <!-- Firebase Web SDK Compat Libraries for Realtime Blessings Sync -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+</head>
+<body>
+
+  <!-- Background Audio Element (music1.mp3 in assets) -->
+  <audio id="bgMusic" loop src="assets/music1.mp3" preload="auto" playsinline></audio>
+
+  <!-- ========================================== -->
+  <!-- MAIN MOBILE INVITATION WEBSITE -->
+  <!-- ========================================== -->
+  <div id="appWrapper" class="app-wrapper">
+    <main class="mobile-frame">
+      
+      <!-- ========================================== -->
+      <!-- SECTION 1: HERO COVER -->
+      <!-- ========================================== -->
+      <section class="hero-section">
+        <div class="hero-floral-bg" aria-hidden="true">
+          <img src="assets/prv.png" alt="" class="hero-floral-img">
+        </div>
+
+        <!-- Top Monogram Logo -->
+        <div class="hero-image-wrapper">
+          <!-- Pure Floating Monogram Logo (A & F) -->
+          <div class="hero-monogram-logo">
+            <span class="monogram-initial">A</span>
+            <span class="monogram-ampersand">&</span>
+            <span class="monogram-initial">F</span>
+          </div>
+        </div>
+
+        <!-- Section Content -->
+        <div class="hero-content">
+
+          <!-- Subtitle Greeting -->
+          <p class="hero-subtitle scroll-reveal delay-1">Wedding Reception</p>
+
+          <!-- Premium Light Calligraphy Names -->
+          <div id="namesContainer" class="names-container scroll-reveal delay-2" title="Tap for celebration confetti!">
+            <h1 id="displayGroom" class="groom-name">Ajmal</h1>
+            <div class="ampersand">weds</div>
+            <h1 id="displayBride" class="bride-name">Fathima Amal</h1>
+          </div>
+
+          <!-- Decorative Line Divider -->
+          <div class="divider-container scroll-reveal delay-3">
+            <div class="divider-line"></div>
+            <span class="heart-icon">✦</span>
+            <div class="divider-line"></div>
+          </div>
+
+          <!-- Date & Location -->
+          <div class="scroll-reveal delay-4">
+            <p id="displayDate" class="wedding-date">SUNDAY, JANUARY 03, 2027</p>
+            <p id="displayLocation" class="wedding-location">PRINCE AUDITORIUM, KAKKODI</p>
+          </div>
+
+        </div>
+
+        <!-- Scroll Hint -->
+        <div id="scrollHint" class="scroll-hint scroll-reveal delay-4">
+          <span>Scroll Down</span>
+          <span class="scroll-arrow">↓</span>
+        </div>
+
+      </section>
+
+      <!-- ========================================== -->
+      <!-- INTERACTIVE COUPLE JOIN ANIMATION (cp1.png & cp2.png) -->
+      <!-- ========================================== -->
+      <section id="coupleJoinSection" class="couple-join-section">
+        <div class="couple-join-container">
+          <img src="assets/cp1.png" id="cp1Img" alt="Couple Part 1" class="cp-img cp1-img">
+          <img src="assets/cp2.png" id="cp2Img" alt="Couple Part 2" class="cp-img cp2-img">
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- SECTION 2: FAMILY INVITATION & CALENDAR -->
+      <!-- ========================================== -->
+      <section class="section-family-calendar">
+        
+        <!-- Divider -->
+        <div class="divider-container scroll-reveal">
+          <div class="divider-line"></div>
+          <span class="heart-icon">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Wedding Nikkah Invitation Card -->
+        <div class="family-invite-card scroll-reveal">
+          
+          <!-- Quran & Dua Header Block -->
+          <div class="quran-header-block">
+            <img src="assets/bismi.png" alt="Bismillah" class="bismi-img">
+            <h2 class="section-title" style="margin-top: 10px; margin-bottom: 8px; font-size: 19px; letter-spacing: 0.2em;">WEDDING  INVITATION</h2>
+          </div>
+
+          <p class="invite-host-name" style="margin-top: 20px;">
+            Mr. Aalimon. V.C & Mrs. Jameela. N.V
+          </p>
+          <p class="invite-host-address">
+            Nelluvail Valappil, Morikkara, Kakkodi
+          </p>
+          <p class="invite-host-memory" style="margin-bottom: 18px;">
+            (Grandson of Late Moideenkoya Haji & Late Kadeeja)
+          </p>
+
+          <p class="invite-message-sub" style="font-family: var(--font-serif); font-size: 15.5px; line-height: 1.65; color: var(--text-main); font-style: italic; max-width: 380px; margin: 0 auto 24px auto;">
+            “As our children begin their life together in faith, love and companionship, we warmly invite you to join us and grace this special day with your presence and prayers. Your blessing would truly complete our happiness.”
+          </p>
+
+          <!-- Couple Details Box -->
+          <div class="couple-details-box scroll-reveal">
+            
+            <!-- Groom Details -->
+            <div class="person-card">
+              <h3 class="person-name">Ajmal. N.V</h3>
+            </div>
+
+            <div class="names-connector">Weds</div>
+
+            <!-- Bride Details -->
+            <div class="person-card">
+              <h3 class="person-name">Fathima Amal. C.P</h3>
+              <p class="parent-relation">(D/O Mr. Noushad. C.P & Mrs. Jamshitha, C.P. House, Olavanna)</p>
+            </div>
+
+          </div>
+
+          <div class="solemnized-note scroll-reveal" style="margin-top: 18px;">
+            <p style="font-family: var(--font-serif); font-size: 16px; color: var(--text-main);">
+              Insha Allah,<br>
+              on <strong>Sunday, 03 January 2027</strong><br>
+              <span style="font-size: 13.5px; color: var(--text-muted); font-style: normal;">1448 Rajab 24</span>
+            </p>
+           
+            <span class="nikkah-timing-badge" style="display: inline-block; margin-bottom: 14px;">⏰ Reception: 6:00 PM to 9:00 PM</span>
+            <p style="font-family: var(--font-serif); font-size: 15.5px; color: var(--text-main); margin-top: 6px;">
+              at <strong style="color: var(--color-gold);">Prince Auditorium</strong><br>
+              <span style="font-family: var(--font-sans); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted);">Kakkodi</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Decorative Divider -->
+        <div class="divider-container scroll-reveal">
+          <div class="divider-line"></div>
+          <span class="heart-icon">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Save The Date & Calendar Section -->
+        <div class="calendar-section scroll-reveal">
+          <h2 class="section-title">SAVE THE DATE</h2>
+
+          <!-- Short Week Calendar Cards Container -->
+          <div class="short-calendar-container">
+            
+            <!-- Wedding Reception -->
+            <div class="event-calendar-card">
+              <div class="event-cal-header">
+                <div class="event-cal-title-group">
+                  <span class="event-cal-icon">🕌</span>
+                  <span class="event-cal-title">Wedding Reception</span>
+                </div>
+                <span class="event-cal-date">03 Jan 2027 | 6:00 PM – 9:00 PM</span>
+              </div>
+              <div class="calendar-weekdays">
+                <span>F</span><span>S</span><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span>
+              </div>
+              <div class="calendar-days short-week-days">
+                <span>1</span><span>2</span> <span class="day-wedding-date" title="Wedding Reception - Jan 03, 2027">
+                  <svg class="heart-svg" viewBox="0 0 24 24" fill="rgba(197, 160, 89, 0.2)" stroke="#C5A059" stroke-width="1.8">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                  </svg>
+                  <span class="date-num">3</span>
+                </span><span>4</span><span>5</span><span>6</span><span>7</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive Scroll-Driven Car Animation Track -->
+          <div id="carAnimationTrack" class="car-animation-track">
+            <img src="assets/car.png" id="scrollingCarImg" alt="Wedding Car" class="scrolling-car-img">
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ========================================== -->
+      <!-- SECTION 3: COUNTDOWN & VENUE LOCATION -->
+      <!-- ========================================== -->
+      <section class="section-countdown-venue">
+        
+        <!-- Divider -->
+        <div class="divider-container scroll-reveal">
+          <div class="divider-line"></div>
+          <span class="heart-icon">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Countdown Timer Block -->
+        <div class="countdown-block scroll-reveal">
+          <h2 class="section-title">COUNTDOWN TO THE RECEPTION</h2>
+          <p class="section-subtitle">We can't wait to celebrate with you</p>
+
+          <div id="countdownTimer" class="countdown-grid">
+            <div class="countdown-item">
+              <span id="cdDays" class="countdown-number">00</span>
+              <span class="countdown-label">DAYS</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-item">
+              <span id="cdHours" class="countdown-number">00</span>
+              <span class="countdown-label">HOURS</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-item">
+              <span id="cdMinutes" class="countdown-number">00</span>
+              <span class="countdown-label">MINS</span>
+            </div>
+            <div class="countdown-colon">:</div>
+            <div class="countdown-item">
+              <span id="cdSeconds" class="countdown-number">00</span>
+              <span class="countdown-label">SECS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative Line Divider -->
+        <div class="divider-container scroll-reveal">
+          <div class="divider-line"></div>
+          <span class="heart-icon">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Event Date & Venue Location Block -->
+        <div class="venue-block scroll-reveal" style="margin-top: 24px;">
+          <h2 class="section-title">EVENT & VENUE LOCATION</h2>
+       
+          <div class="venue-info-list">
+
+            <!-- Reception Date & Venue Row -->
+            <div class="venue-info-item scroll-reveal">
+              <span class="info-emoji">🕌</span>
+              <div class="info-text-group">
+                <h4 class="info-heading">Wedding Reception</h4>
+                <p class="info-detail">Sunday, 03 January 2027 (1448 Rajab 24)</p>
+               
+                <p class="info-detail" style="margin-top: 4px; font-weight: 600; color: var(--color-maroon);">
+                  ⏰ 6:00 PM to 9:00 PM
+                </p>
+                <p class="info-detail" style="margin-top: 6px; font-weight: 500; color: var(--gold-dark);">
+                  📍 Prince Auditorium, Kakkodi
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Get Directions Button -->
+          <div class="directions-action scroll-reveal">
+            <a 
+              id="getNikkahDirectionsBtn" 
+              href="https://www.google.com/maps/search/?api=1&query=Prince+Auditorium+Kakkodi" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="btn-directions"
+            >
+              
+              <span>Prince Auditorium, Kakkodi</span>
+              <span class="emoji-btn">📍</span>
+            </a>
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+
+      <!-- ========================================== -->
+      <!-- SECTION 4: SHARING HAPPINESS -->
+      <!-- ========================================== -->
+      <section class="section-sharing-happiness">
+        <div class="sharing-card scroll-reveal">
+          <div class="sharing-icon">✨</div>
+          <h2 class="sharing-title">SHARING HAPPINESS</h2>
+          <div class="divider-line-small"></div>
+          <p class="sharing-names">
+            Sulaiman. T.T, Ashraf. T.T, Ummer. N.V, Faisal. N.V
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- SECTION 5: FINAL ENDING & FOOTER -->
+      <!-- ========================================== -->
+      <section class="section-ending-footer">
+        
+        <!-- Top Divider -->
+        <div class="divider-container scroll-reveal">
+          <div class="divider-line"></div>
+          <span class="heart-icon">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <div class="ending-card scroll-reveal">
+          
+          <!-- Couple Logo Typography (A & F) -->
+          <div class="ending-monogram-logo">
+            <span class="ending-initial">A</span>
+            <span class="ending-ampersand">&</span>
+            <span class="ending-initial">F</span>
+          </div>
+
+          <!-- Islamic Quote Footer -->
+          <p class="final-invite-sentence" style="font-weight: 500; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-main); line-height: 1.6;">
+            "AS WE EMBARK ON THIS JOURNEY TOGETHER, YOUR PRESENCE WILL BLESS OUR DAY."
+          </p>
+
+          <p class="blessings-family-line" style="margin-top: 16px; font-family: var(--font-serif); font-size: 15px; color: var(--text-muted); font-style: italic; line-height: 1.5;">
+            with Best Compliments from<br>
+            <strong style="font-style: normal; color: var(--text-main); font-weight: 600; font-family: var(--font-sans); font-size: 13px; letter-spacing: 0.06em; display: inline-block; margin-top: 4px;">Friends & Relatives</strong>
+          </p>
+
+          <div class="ending-heart">♥</div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="app-footer scroll-reveal">
+          <p class="footer-credits">
+            Crafted with <span class="footer-heart">♥</span> by <span class="team-leora">Team Leora</span>
+          </p>
+        </footer>
+
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Floating Music Toggle Button -->
+  <button id="musicBtn" class="music-btn" title="Toggle Music">🎵</button>
+
+  <!-- JavaScript with cache-busting parameter for mobile devices -->
+  <script src="script.js?v=6.4"></script>
+</body>
+</html>
