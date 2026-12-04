@@ -232,6 +232,51 @@ document.addEventListener('DOMContentLoaded', () => {
   updateCountdown();
   setInterval(updateCountdown, 1000);
 
+  // 9. Send Blessings & Share Invitation Buttons
+  const sendBlessingBtn = document.getElementById('sendBlessingBtn');
+  const shareInviteBtn = document.getElementById('shareInviteBtn');
+  const actionFeedback = document.getElementById('actionFeedback');
+
+  if (sendBlessingBtn) {
+    sendBlessingBtn.addEventListener('click', () => {
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 80,
+          spread: 75,
+          origin: { y: 0.75 },
+          colors: ['#0F1F38', '#C5A059', '#4E6B8A', '#EFE2C6']
+        });
+      }
+      if (actionFeedback) {
+        actionFeedback.textContent = 'JazakAllahu Khairan! Thank you for your prayers & blessings ♥';
+      }
+    });
+  }
+
+  if (shareInviteBtn) {
+    shareInviteBtn.addEventListener('click', async () => {
+      const shareData = {
+        title: 'Wedding Reception — Ajmal & Fathima Amal',
+        text: 'Cordially inviting you to the Wedding Reception of Ajmal. N.V & Fathima Amal. C.P on Sunday, 03 January 2027 at Prince Auditorium, Kakkodi.',
+        url: window.location.href
+      };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(window.location.href);
+          if (actionFeedback) {
+            actionFeedback.textContent = 'Invitation link copied! Ready to share 💌';
+          }
+        }
+      } catch (err) {
+        if (err.name !== 'AbortError' && actionFeedback) {
+          actionFeedback.textContent = 'Share this link: ' + window.location.href;
+        }
+      }
+    });
+  }
+
   // ==========================================
   // 10. REALTIME BLESSINGS WALL (FIREBASE INTEGRATION & LOCAL FALLBACK)
   // ==========================================

@@ -11,25 +11,26 @@
 :root {
   --color-navy: #0F1F38;
   --color-navy-dark: #091322;
-  --color-slate-blue: #5C7897;
+  --color-slate-blue: #4E6B8A;
   --color-gold: #C5A059;
   --color-gold-dark: #9E7B35;
-  --color-champagne: #F2E6CE;
-  --color-offwhite: #F4F7FB;
+  --color-champagne: #EFE2C6;
+  --color-offwhite: #CBD9EA;
   --color-white: #FFFFFF;
+  --card-surface: rgba(247, 250, 255, 0.86);
 
   /* Aliases for full compatibility */
   --color-maroon: #0F1F38;
   --color-maroon-dark: #091322;
-  --color-dusty-rose: #5C7897;
+  --color-dusty-rose: #4E6B8A;
   --color-blush-rose: #C5A059;
 
-  --bg-cream: #F4F7FB;
-  --bg-offwhite: #F4F7FB;
+  --bg-cream: #CBD9EA;
+  --bg-offwhite: #CBD9EA;
 
   --text-main: #0F1F38;
-  --text-muted: #5C7897;
-  --text-light: #7B92A8;
+  --text-muted: #4E6B8A;
+  --text-light: #6E87A3;
 
   --gold-accent: #C5A059;
   --gold-dark: #9E7B35;
@@ -166,10 +167,10 @@ body {
   width: 100%;
   max-width: 480px;
   min-height: 100vh;
-  background-color: var(--bg-offwhite);
+  background: linear-gradient(180deg, #CBD9EA 0%, #DAE6F3 45%, #C7D6E8 100%);
   position: relative;
   overflow: hidden;
-  box-shadow: none;
+  box-shadow: 0 0 40px rgba(15, 31, 56, 0.12);
   border: none;
 }
 
@@ -212,6 +213,40 @@ body {
   object-fit: cover;
   object-position: center bottom;
   opacity: 0.92;
+}
+
+/* Subtle Floating Gold Sparkles in Hero */
+.hero-sparkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+}
+
+.hero-sparkles span {
+  position: absolute;
+  bottom: 10%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #F5DFA9 0%, #C5A059 70%, transparent 100%);
+  opacity: 0;
+  animation: floatSparkle 7s infinite ease-in-out;
+}
+
+.hero-sparkles span:nth-child(1) { left: 14%; animation-delay: 0s; animation-duration: 6.5s; }
+.hero-sparkles span:nth-child(2) { left: 28%; width: 5px; height: 5px; animation-delay: 1.5s; animation-duration: 7.5s; }
+.hero-sparkles span:nth-child(3) { left: 46%; width: 7px; height: 7px; animation-delay: 2.8s; animation-duration: 6.2s; }
+.hero-sparkles span:nth-child(4) { left: 64%; width: 5px; height: 5px; animation-delay: 0.9s; animation-duration: 8s; }
+.hero-sparkles span:nth-child(5) { left: 78%; animation-delay: 3.4s; animation-duration: 6.8s; }
+.hero-sparkles span:nth-child(6) { left: 88%; width: 4px; height: 4px; animation-delay: 2.1s; animation-duration: 7.2s; }
+
+@keyframes floatSparkle {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  25% { opacity: 0.75; }
+  75% { opacity: 0.45; }
+  100% { transform: translateY(-280px) scale(1.1); opacity: 0; }
 }
 
 .hero-image-wrapper {
@@ -571,6 +606,11 @@ body {
   max-width: 380px;
   width: 100%;
   margin-bottom: 10px;
+  background: var(--card-surface);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  border-radius: 24px;
+  padding: 28px 20px;
+  box-shadow: 0 10px 30px rgba(15, 31, 56, 0.07);
 }
 
 .invite-host-name {
@@ -682,8 +722,8 @@ body {
 .event-calendar-card {
   position: relative;
   width: 100%;
-  background: var(--color-white);
-  border: none;
+  background: var(--card-surface);
+  border: 1px solid rgba(197, 160, 89, 0.3);
   border-radius: 14px 2px 14px 14px;
   padding: 16px 18px;
   box-shadow: 0 8px 24px rgba(15, 31, 56, 0.07), 0 2px 6px rgba(0, 0, 0, 0.03);
@@ -925,8 +965,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: var(--color-white);
-  border: 1px solid rgba(92, 120, 151, 0.25);
+  background: var(--card-surface);
+  border: 1px solid rgba(197, 160, 89, 0.35);
   border-radius: 12px;
   padding: 10px 14px;
   box-shadow: 0 4px 12px rgba(15, 31, 56, 0.05);
@@ -980,8 +1020,8 @@ body {
   gap: 14px;
   text-align: left;
   padding: 16px 18px;
-  background: var(--color-white);
-  border: 1px solid rgba(92, 120, 151, 0.25);
+  background: var(--card-surface);
+  border: 1px solid rgba(197, 160, 89, 0.35);
   border-radius: 16px;
   box-shadow: 0 4px 15px rgba(15, 31, 56, 0.05);
 }
@@ -1362,11 +1402,11 @@ body {
   width: 100%;
   max-width: 380px;
   padding: 22px 20px;
-  background: var(--color-white);
-  border: 1px solid rgba(92, 120, 151, 0.25);
+  background: var(--card-surface);
+  border: 1px solid rgba(197, 160, 89, 0.35);
   border-radius: 20px;
   text-align: center;
-  box-shadow: 0 6px 20px rgba(15, 31, 56, 0.05);
+  box-shadow: 0 6px 20px rgba(15, 31, 56, 0.06);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1462,6 +1502,63 @@ body {
 .ending-heart {
   color: var(--color-blush-rose);
   font-size: 16px;
+}
+
+.ending-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.btn-blessing,
+.btn-share-invite {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-blessing {
+  background: var(--color-maroon);
+  color: var(--color-white);
+  border: 1px solid var(--color-maroon);
+  box-shadow: 0 6px 18px rgba(15, 31, 56, 0.16);
+}
+
+.btn-blessing:hover {
+  background: var(--color-maroon-dark);
+  transform: translateY(-2px);
+}
+
+.btn-share-invite {
+  background: var(--card-surface);
+  color: var(--color-maroon);
+  border: 1px solid rgba(197, 160, 89, 0.65);
+  box-shadow: 0 4px 12px rgba(15, 31, 56, 0.06);
+}
+
+.btn-share-invite:hover {
+  background: var(--color-champagne);
+  transform: translateY(-2px);
+}
+
+.action-feedback {
+  margin-top: 12px;
+  min-height: 18px;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--color-maroon);
 }
 
 .app-footer {
